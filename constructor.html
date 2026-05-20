@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>UpStart - Конструктор таблицы кампаний</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/constructor.js" defer></script>
+</head>
+<body>
+<header>
+    <div>
+        <span>UpStart</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="campaigns.html">Кампании</a></li>
+            <li><a href="create.html">Создать кампанию</a></li>
+            <li><a href="statistics.html">Статистика</a></li>
+            <li><a href="constructor.html">Конструктор</a></li>
+            <li><a href="users.html">Пользователи</a></li>
+
+        </ul>
+    </nav>
+    <div>
+        <span>👛</span>
+        <span>Подключить кошелек</span>
+    </div>
+</header>
+
+<main>
+    <section id="constructor-form">
+        <form id="campaignTableForm">
+            <div class="form-group">
+                <label for="timeRange">Период отображения:</label>
+                <select id="timeRange" name="timeRange" required>
+                    <option value="all">Все кампании</option>
+                    <option value="active">Только активные</option>
+                    <option value="completed">Завершенные</option>
+                    <option value="week">За последнюю неделю</option>
+                    <option value="month">За последний месяц</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="maxCampaigns">Максимальное количество кампаний:</label>
+                <input type="number" id="maxCampaigns" name="maxCampaigns" min="1" max="50" value="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>Отображаемые колонки:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="columns" value="name" checked> Название</label>
+                    <label><input type="checkbox" name="columns" value="category" checked> Категория</label>
+                    <label><input type="checkbox" name="columns" value="progress" checked> Прогресс</label>
+                    <label><input type="checkbox" name="columns" value="amount" checked> Сумма</label>
+                    <label><input type="checkbox" name="columns" value="backers" checked> Спонсоры</label>
+                    <label><input type="checkbox" name="columns" value="deadline" checked> Дедлайн</label>
+                    <label><input type="checkbox" name="columns" value="status" checked> Статус</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="sortBy">Сортировка по:</label>
+                <select id="sortBy" name="sortBy" required>
+                    <option value="newest">Сначала новые</option>
+                    <option value="oldest">Сначала старые</option>
+                    <option value="progress">Прогресс (%)</option>
+                    <option value="amount">Сумма</option>
+                    <option value="deadline">Ближайший дедлайн</option>
+                </select>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Сгенерировать таблицу</button>
+                <button type="button" id="saveConfig" class="btn-secondary">Сохранить настройки</button>
+                <button type="button" id="loadConfig" class="btn-secondary">Загрузить настройки</button>
+                <button type="button" id="resetConfig" class="btn-secondary">Сбросить</button>
+            </div>
+        </form>
+    </section>
+
+    <section id="table-result">
+        <h2>Результат генерации</h2>
+        <div id="generatedTable"></div>
+    </section>
+</main>
+
+<footer>
+</footer>
+</body>
+</html>

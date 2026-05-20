@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="BlockFund - децентрализованная платформа краудфандинга на блокчейне">
+    <meta name="keywords" content="краудфандинг, блокчейн, смарт-контракты, Ethereum, финансирование проектов">
+    <title>UpStart - Децентрализованная платформа краудфандинга</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/new.js" defer></script>
+</head>
+<body>
+<header>
+    <div>
+        <span>UpStart</span>
+    </div>
+
+    <div class="burger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="campaigns.html">Кампании</a></li>
+            <li><a href="create.html">Создать кампанию</a></li>
+            <li><a href="statistics.html">Статистика</a></li>
+            <li><a href="constructor.html">Конструктор</a></li>
+            <li><a href="users.html">Пользователи</a></li>
+
+        </ul>
+    </nav>
+    <div>
+        <span>👛</span>
+        <span>Подключить кошелек</span>
+    </div>
+</header>
+
+<main>
+    <section>
+        <h1>Децентрализованная платформа краудфандинга</h1>
+        <p>Создавайте и поддерживайте проекты с помощью смарт-контрактов.<strong> Гарантия выполнения условий и безопасность средств.</strong></p>
+        <div>
+            <button>Создать кампанию</button>
+            <button>Исследовать проекты</button>
+        </div>
+    </section>
+
+    <section id="campaigns">
+        <h2>Активные кампании</h2>
+        <p>Поддержите инновационные проекты, которые вас вдохновляют</p>
+
+        <div>
+            <button class="active">Все</button>
+            <button>Технологии</button>
+            <button>Искусство</button>
+            <button>Социальные</button>
+            <button>Завершающиеся</button>
+        </div>
+        <div>
+            <article>
+                <h3>SocialChain - платформа без цензуры</h3>
+                <p><em>Технологии</em></p>
+                <p>Создаем социальную сеть на блокчейне, где пользователи владеют своими данными и контентом.</p>
+                <p><strong>75% собрано</strong> (15/20 ETH)</p>
+                <progress value="75" max="100"></progress>
+                <div>
+                    <p><strong>👥 42 человека поддержали</strong></p>
+                    <p><strong>⏳ Закроется через 18 дней</strong></p>
+                    <p><strong>📅 Стартовал 12 ноября 2025</strong></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Цифровое искусство будущего</h3>
+                <p><em>Искусство</em></p>
+                <p>Создание уникальной коллекции NFT, вдохновленной космосом и технологиями.</p>
+                <p><strong>120% собрано</strong> (12/10 ETH)</p>
+                <progress value="100" max="100"></progress>
+                <div>
+                    <p><strong>👥 87 человек поддержали</strong></p>
+                    <p><strong>✅ Успешно завершен</strong></p>
+                    <p><strong>📅 Стартовал 5 ноября 2025</strong></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Чистые океаны с блокчейном</h3>
+                <p><em>Социальные</em></p>
+                <p>Разработка системы отслеживания переработки пластика с помощью технологии блокчейн.</p>
+                <p><strong>30% собрано</strong> (3/10 ETH)</p>
+                <progress value="30" max="100"></progress>
+                <div>
+                    <p><strong>👥 15 человек поддержали</strong></p>
+                    <p><strong>⏳ Закроется через 27 дней</strong></p>
+                    <p><strong>📅 Стартовал 3 дня назад</strong></p>
+                </div>
+            </article>
+        </div>
+
+    </section>
+
+    <section id="statistics">
+        <h2>Статистика платформы</h2>
+        <p>Обзор последних транзакций и активности на платформе</p>
+
+        <div class="stats-table">
+            <div class="table-header">
+                <div>Проект</div>
+                <div>Категория</div>
+                <div>Сумма</div>
+                <div>Дата</div>
+                <div>Статус</div>
+            </div>
+
+            <div class="table-row">
+                <div>SocialChain</div>
+                <div>Технологии</div>
+                <div>2.5 ETH</div>
+                <div>15.11.2025</div>
+                <div class="status-success" data-label="Статус">Успешно</div>
+            </div>
+
+            <div class="table-row">
+                <div>Цифровое искусство</div>
+                <div>Искусство</div>
+                <div>1.0 ETH</div>
+                <div>14.11.2025</div>
+                <div class="status-success" data-label="Статус">Успешно</div>
+            </div>
+
+            <div class="table-row">
+                <div>Чистые океаны</div>
+                <div>Социальные</div>
+                <div>0.5 ETH</div>
+                <div>13.11.2025</div>
+                <div class="status-pending" data-label="Статус">В процессе</div>
+            </div>
+
+            <div class="table-row">
+                <div>DeFi платформа</div>
+                <div>Финансы</div>
+                <div>3.2 ETH</div>
+                <div>12.11.2025</div>
+                <div class="status-success" data-label="Статус">Успешно</div>
+            </div>
+
+            <div class="table-row">
+                <div>VR образование</div>
+                <div>Образование</div>
+                <div data-label="Сумма">1.8 ETH</div>
+                <div data-label="Дата">11.11.2025</div>
+                <div class="status-failed" data-label="Статус">Неудача</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2>Как это работает</h2>
+        <p>Прозрачный и безопасный процесс с использованием смарт-контрактов</p>
+        <aside>
+            <blockquote>
+                <p><q>Мы хотели создать платформу, которая даст людям возможность строить децентрализованные приложения, способные изменить мир</q></p>
+                <cite>- Гэвин Вуд, сооснователь Ethereum и создатель Polkadot</cite>
+            </blockquote>
+            <p>Наша платформа использует <em>смарт-контракты</em> для обеспечения <b>полной прозрачности</b>,
+                где <del>доверие к людям</del> <ins>заменяется доверием к коду</ins>.</p>
+        </aside>
+        <ol>
+            <li>
+                <h3>Создание кампании</h3>
+                <p>Создатель устанавливает цель, условия выпуска средств и сроки. Все правила кодируются в смарт-контракте.</p>
+            </li>
+            <li>
+                <h3>Финансирование</h3>
+                <p>Спонсоры переводят средства в смарт-контракт, а не напрямую создателю. Средства блокируются до выполнения условий.</p>
+            </li>
+            <li>
+                <h3>Выполнение условий</h3>
+                <p>При достижении целей или подтверждении доставки наград смарт-контракт автоматически переводит средства создателю.</p>
+            </li>
+            <li>
+                <h3>Гарантия возврата</h3>
+                <p>Если условия не выполнены в установленный срок, спонсоры автоматически получают свои средства обратно.</p>
+            </li>
+        </ol>
+
+        <aside>
+            <h3>Пример смарт-контракта</h3>
+            <pre><code>
+contract UpStartCampaign {
+    address public creator;
+    uint public goal;
+    uint public deadline;
+    mapping(address => uint) public contributions;
+
+    function contribute() public payable {
+        require(block.timestamp < deadline, "Кампания завершена");
+        contributions[msg.sender] += msg.value;
+    }
+
+    function releaseFunds() public {
+        require(block.timestamp >= deadline, "Кампания еще активна");
+        require(address(this).balance >= goal, "Цель не достигнута");
+        payable(creator).transfer(address(this).balance);
+    }
+}
+            </code></pre>
+        </aside>
+    </section>
+
+    <section id="create">
+        <h2>Создайте свою кампанию</h2>
+        <p>Запустите проект с гарантией для спонсоров и прозрачными условиями</p>
+
+        <ol>
+            <li>
+                <h3>Опишите проект</h3>
+                <p>Расскажите о своей идее и целях</p>
+            </li>
+            <li>
+                <h3>Установите условия</h3>
+                <p>Определите, когда будут выпущены средства</p>
+            </li>
+            <li>
+                <h3>Запустите кампанию</h3>
+                <p>Смарт-контракт развернут автоматически</p>
+            </li>
+        </ol>
+
+        <button>Начать создание кампании</button>
+    </section>
+
+    <aside>
+        <h3>Наша миссия</h3>
+        <pre>
+  /\
+ /  \
+/____\
+\    /
+ \  /
+  \/    </pre>
+        <p><em>Вкладывайте Ethereum, дайте зародиться новым проектам</em></p>
+    </aside>
+</main>
+
+<footer>
+    <div>
+        <h3>UpStart</h3>
+        <p>Децентрализованная платформа краудфандинга на блокчейне. <span>Прозрачность, безопасность и доверие.</span></p>
+        <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">t</a>
+            <a href="#" class="social-link">in</a>
+            <a href="#" class="social-link">tg</a>
+        </div>
+    </div>
+
+    <div>
+        <h3>Платформа</h3>
+        <ul>
+            <li><a href="#">Исследовать кампании</a></li>
+            <li><a href="#">Создать кампанию</a></li>
+            <li><a href="#">Как это работает</a></li>
+        </ul>
+    </div>
+
+    <div>
+        <p>&copy; 2025 UpStart. Все права защищены. Децентрализовано с ❤️</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>
